@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\boyAdventureUSFX.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{D51C0D26-B9E0-4804-8924-3ACA738314B9}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\boyAdventureUSFX.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\boyAdventureUSFXEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{828CCD7B-18E6-4F11-B885-0C72A77515A1}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\boyAdventureUSFX">
+      <UniqueIdentifier>{30F4F461-6068-4339-87A0-004774830200}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\boyAdventureUSFX\boyAdventureUSFX.Build.cs">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\boyAdventureUSFX\boyAdventureUSFX.cpp">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\boyAdventureUSFX\boyAdventureUSFX.h">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\boyAdventureUSFX\boyAdventureUSFXCharacter.cpp">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\boyAdventureUSFX\boyAdventureUSFXCharacter.h">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\boyAdventureUSFX\boyAdventureUSFXGameMode.cpp">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\boyAdventureUSFX\boyAdventureUSFXGameMode.h">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\boyAdventureUSFX\Obstaculo.cpp">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\boyAdventureUSFX\Obstaculo.h">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\boyAdventureUSFX\ObstaculoPiso.cpp">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\boyAdventureUSFX\ObstaculoPiso.h">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\boyAdventureUSFX\pisoLentito.cpp">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\boyAdventureUSFX\pisoLentito.h">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\boyAdventureUSFX\PisoLento.cpp">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\boyAdventureUSFX\PisoLento.h">
+      <Filter>Source\boyAdventureUSFX</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

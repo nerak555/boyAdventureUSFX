@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "boyAdventureUSFX",
+			"Path": "C:\\Users\\LENOVO\\Desktop\\SIS457\\boyAdventureUSFX\\Source\\boyAdventureUSFX.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "boyAdventureUSFXEditor",
+			"Path": "C:\\Users\\LENOVO\\Desktop\\SIS457\\boyAdventureUSFX\\Source\\boyAdventureUSFXEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
